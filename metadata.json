@@ -1,0 +1,7 @@
+{
+  "name": "Distributed Tourism Intelligence System",
+  "description": "An AI-powered Indian tourism management platform focusing on smart itinerary planning, real-time crowd management, and multilingual assistance for a seamless travel experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
